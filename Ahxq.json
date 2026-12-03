@@ -1,14 +1,20 @@
 {
   "author": "Ahxq",
-  "version": "4.3.4",
-  "description": "Ahxq PLD / DRK / WHM / DRG / NIN / SAM / VPR / BRD / MCH / BLM / SMN / RDM / WAR / GNB / SCH / DNC PvP ACR for Traditional Chinese (TC), Dalamud API13 and PromeRotation API13.",
   "supportedJobs": [
+    {
+      "job": "WAR",
+      "contentScope": "PvP"
+    },
     {
       "job": "PLD",
       "contentScope": "PvP"
     },
     {
       "job": "DRK",
+      "contentScope": "PvP"
+    },
+    {
+      "job": "GNB",
       "contentScope": "PvP"
     },
     {
@@ -52,14 +58,6 @@
       "contentScope": "PvP"
     },
     {
-      "job": "WAR",
-      "contentScope": "PvP"
-    },
-    {
-      "job": "GNB",
-      "contentScope": "PvP"
-    },
-    {
       "job": "SCH",
       "contentScope": "PvP"
     },
@@ -68,10 +66,12 @@
       "contentScope": "PvP"
     }
   ],
-  "apiVersion": 13,
-  "referencePromeVersion": "1.3.1.4",
-  "downloadUrl": "https://raw.githubusercontent.com/Aahxq/Hxq/main/Ahxq.zip",
+  "apiVersion": 15,
+  "referencePromeVersion": "1.5.11.1",
+  "downloadUrl": "https://raw.githubusercontent.com/Aahxq/ACR/main/Ahxq.zip",
+  "version": "4.3.16",
+  "description": "PVPACR，PrKey≥2限定",
   "sourceRepositoryUrl": "",
-  "sponsorUrl": "",
-  "sha256": "ecba0e70deadb3056fefadd10d0babb06189d090577624405043505c480decbc"
+  "sponsorUrl": "https://ifdian.net/a/Hxq888",
+  "sha256": "fda34317b8b2b22d295f15b7581d5eb71c6c32d5d1227e71cb198101edf8128f"
 }
