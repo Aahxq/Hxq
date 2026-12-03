@@ -1,6 +1,6 @@
 {
   "author": "Ahxq",
-  "version": "4.3.16",
+  "version": "4.3.17",
   "description": "Ahxq PLD / DRK / WHM / DRG / NIN / SAM / VPR / BRD / MCH / BLM / SMN / RDM / WAR / GNB / SCH / DNC PvP ACR for Traditional Chinese (TC), Dalamud API13 and PromeRotation API13.",
   "supportedJobs": [
     {
@@ -73,5 +73,5 @@
   "downloadUrl": "https://raw.githubusercontent.com/Aahxq/Hxq/main/Ahxq.zip",
   "sourceRepositoryUrl": "",
   "sponsorUrl": "",
-  "sha256": "f8d96d8cd05b8ed97f8af1fbec8ffe2438fd9d238438cc0d803558468e00b373"
+  "sha256": "72cccb97f478938e96c87feb488438e4e736f99eb245cb35ea7af2511008e261"
 }
